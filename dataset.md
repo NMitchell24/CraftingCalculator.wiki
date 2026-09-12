@@ -8,8 +8,8 @@ have for each. Tap on any card to go to a list of those records where you can vi
 
 The droplist at the very top says which dataset you're looking at. Everything below it, and everything
 on every other screen, belongs to it. Tap it to switch to another dataset, and use the
-![Rename](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/edit.svg), ![New](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg) and ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg) icons beside it to
-manage it.
+![Rename](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/edit.svg), ![New](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg), ![Copy](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/content-copy.svg) and
+![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg) icons beside it to manage it.
 
 If you only play one game, you can ignore that row entirely and never think about it again.
 
