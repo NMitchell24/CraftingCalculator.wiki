@@ -125,6 +125,9 @@ temporary and won't impact any saved favorites. Saved favorites reference the bl
 
 - **The number in a quantity stepper is editable.** Tap it and type. Much faster than tapping **+** two
   hundred times.
+- **Or make the stepper move in tens.** ![Step by 10](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/x10.svg) **Step by 10** on the
+  [Craft screen](craft-screen#stepping-by-ten) switches every row over at once, for when you want 40
+  arrows and don't feel like typing.
 - **A quantity of zero keeps the row.** Handy for asking "what does this batch look like without the
   armor?" without losing your selection.
 - **Press and hold ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg)** in Delete mode to back out with nothing deleted.
