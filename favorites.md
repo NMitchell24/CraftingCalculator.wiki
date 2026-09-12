@@ -7,6 +7,9 @@ devices that your farms produce enough resources for, or exactly how to build th
 going to want that same list on the next server, the next wipe, the next character, the next time you want to make a 
 buttload of units. Save it once, load it in a tap.
 
+A favorite belongs to the [dataset](managing-datasets) it was saved in, the same as everything else.
+Switch datasets, and you'll see that dataset's favorites instead.
+
 ## Saving one
 
 Build your batch on the [Craft screen](craft-screen), then tap ![Save as favorite](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/save.svg)

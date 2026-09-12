@@ -38,6 +38,9 @@ Everything you create — every component, blueprint, category and favorite — 
 - **No telemetry.** Nothing about you or your dataset is collected or sent anywhere. When I said 100% free, I meant 
   it. Your data is **not** some hidden cost.
 
+All of your [datasets](managing-datasets) share that one database file, so this applies to every one of
+them at once.
+
 It also means that the app comes with an honest caveat: **your dataset lives and dies with the app's storage.** 
 There's no cloud copy and no built-in export yet, so uninstalling the app, or clearing its data from your device's
 settings, takes your recipes with it. Worth knowing before you spend an evening entering a modpack.
