@@ -37,6 +37,9 @@ directly. Tapping anywhere on the card does the same thing.
 > 
 > The **![Delete all data](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete-forever.svg) Delete all data** button is 
 > covered at the bottom of this page.
+>
+> The ![Import/Export](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/import-export.svg) **Import/Export** action opens the screen for backing up and sharing
+> your records. See [Import and Export](import-export).
 
 ## Inside a list
 
