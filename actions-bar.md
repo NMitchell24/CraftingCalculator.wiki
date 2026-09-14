@@ -19,6 +19,10 @@ app. See the table below for an overview of these options.
 | ![Favorites](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/star.svg) **Favorites**  | Takes you to the [Favorites Screen](favorites) |
 | ![Dataset](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/menu-book.svg) **Dataset** | Takes you to the [Dataset Screen](dataset)     |
 
+Tapping one of these starts you fresh on that screen. From there, your phone's back gesture takes you to **Craft**, and
+from **Craft** it leaves the app. It won't drag you back through every blueprint you opened on the way. Inside a
+screen, back works the way you'd expect: from the blueprint list, it takes you back to **Dataset**.
+
 ## The Actions Bar
 
 The actions bar options will change depending on which screen you are looking at. Some pages offer Add and Delete 
