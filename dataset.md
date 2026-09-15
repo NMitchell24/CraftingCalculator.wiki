@@ -108,8 +108,8 @@ Tapping a row opens its editor. The fields differ by type. See [Blueprints](blue
 [Components](components) and [Categories](categories) for details about each type. The bar at the bottom is 
 always the same:
 
-- ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg) **Delete:** (on the left, and only on a record that already exists) removes it, after 
-  asking.
+- ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg) **Delete:** the red trash can on the left, only on a record that already exists.
+  Removes it, after asking.
 - **Cancel:** goes back without saving.
 - ![Save](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/save.svg) **Save:** commits. It stays grayed out until the record has a name, because
   a name is required for each record.
