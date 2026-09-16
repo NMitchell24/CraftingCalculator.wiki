@@ -91,8 +91,8 @@ blueprints together, sorted by name. The small line under each name tells you wh
    ![Filter](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/filter-list.svg) narrows it down to a [category](categories) or two.
 2. **Add:** tap ![Add](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg) **Add** on a row to put one in the blueprint.
 3. **Adjust:** once a requirement is in, its row swaps **Add** for ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg), a number you can edit,
-   and ![Plus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg). Tap ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg) when it's down to 1 and it'll get dropped from the 
-   requirements.
+   and ![Plus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg). ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg) stops at 0. Tap it once more at 0 and the requirement gets
+   dropped.
 4. **Close:** tap ![Close](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/close.svg) **Close** in the top corner, or use your phone's back gesture, when you're
    finished. Back closes the list and leaves you on the blueprint.
 
@@ -104,9 +104,10 @@ the buttons, so for Bronze you can type `cop`, tap **Add** and then ![Plus](http
 > still throws all of it away.
 
 Back on the blueprint, each requirement you've added gets a row with ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg), an editable number,
-![Plus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg), and ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg). Tapping ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg) when it's down to 1
-removes the requirement completely. Typing 0 doesn't. The row stays put at 0, so a fat-fingered edit can't quietly
-delete the Copper out of your Bronze.
+![Plus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg), and ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg). ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg) stops at 0, and typing 0
+doesn't remove anything either. The row stays put, so a fat-fingered edit can't quietly delete the Copper out of your
+Bronze. Tap ![Minus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/remove.svg) once more at 0, or tap ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg), when you really do want it
+gone. If you accidentally leave one at 0, **Save** asks you about it before it saves anything.
 
 ### Nesting blueprints
 
