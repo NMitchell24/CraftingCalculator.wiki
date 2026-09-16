@@ -107,7 +107,7 @@ steps at the forge for Bronze, and then a final step for the Axe itself.
 
 1. Tap ![Craft](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/calculate.svg) **Craft** in the navigation bar.
 2. Tap **Craft blueprint**, or the ![Add](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg) action.
-3. Tick `Bronze Axe` and confirm.
+3. Tap ![Add](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg) **Add** on `Bronze Axe`, then ![Close](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/close.svg) **Close**.
 4. Use the ![Plus](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg) stepper to set the quantity to 3.
 
 Look at the **Components** list. There is your farming trip (or shopping list if you can't be bothered to actually 
