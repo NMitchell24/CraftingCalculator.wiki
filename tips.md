@@ -126,10 +126,9 @@ temporary and won't impact any saved favorites. Saved favorites reference the bl
 
 - **The number in a quantity stepper is editable.** Tap it and type. Much faster than tapping **+** two
   hundred times.
-- **Or step in tens.** On a tablet or PC, every row on the [Craft screen](craft-screen#stepping-by-ten) has
-  ![Step down by ten](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/minus-10.svg) and ![Step up by ten](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/plus-10.svg) buttons. On a phone,
-  ![Step by 10](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/x10.svg) **Step by 10** switches every row over at once. Both are for when you want 40 arrows
-  and don't feel like typing.
+- **Or step in tens.** Every card on the [Craft screen](craft-screen#stepping-by-ten) has
+  ![Minus ten](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/minus-10.svg) and ![Plus ten](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/plus-10.svg) buttons, for when you want 40 arrows and
+  don't feel like typing.
 - **A quantity of zero keeps the row.** Handy for asking "what does this batch look like without the
   armor?" without losing your selection.
 - **Press and hold ![Delete](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/delete.svg)** in Delete mode to back out with nothing deleted.

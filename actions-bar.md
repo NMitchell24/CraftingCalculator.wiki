@@ -43,10 +43,9 @@ into ![More](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/ma
 > **Example:** The [Dataset Screen](dataset) has 5 actions. On a phone you'll see Categories, Components and
 > Blueprints, and ![More](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/more-vert.svg) holds Import/Export and Delete all data.
 
-> **Note:** a couple of actions are phone-only. A tablet or PC has room to put them right on each row, so the
-> [Craft Screen](craft-screen#stepping-by-ten)'s ![Step by 10](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/x10.svg) **Step by 10** turns into buttons on
-> every batch row, and the record lists' ![Duplicate](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/content-copy.svg) **Duplicate** turns into a button on
-> every record. One fewer action, and one fewer mode to remember.
+> **Note:** one action is phone-only. A tablet or PC has room to put it right on each row, so the record lists'
+> ![Duplicate](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/content-copy.svg) **Duplicate** turns into a button on every record. One fewer action, and one
+> fewer mode to remember.
 
 ## How these bars behave across devices
 
