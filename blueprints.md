@@ -16,7 +16,7 @@ Gunpowder you need to make — to craft the quantity of Ammo you want.
 ## Creating one
 
 ![Dataset](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/menu-book.svg) **Dataset** → ![Blueprints](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/handyman.svg) **Blueprints** → ![New](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/add.svg) **Add**, 
-or open an existing blueprint by tapping its row.
+or open an existing blueprint by tapping ![Edit](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/edit.svg) on its card.
 
 ### Name
 
@@ -146,7 +146,7 @@ blueprint that uses it, however deep. So if you're editing Gunpowder and Ammo is
 > and they're right back.
 
 > **Tip:** Armor sets and tool tiers are usually 90% identical. To make a near-copy easily, you can use
-> ![Duplicate](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/content-copy.svg) **Duplicate** on the Blueprints list. 
+> ![Copy](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/content-copy.svg) **Copy** on the Blueprints list. 
 > 
 > See [The Dataset Screen](dataset) for more information.
 
