@@ -32,6 +32,7 @@ one you were working in.
 | ![Components](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/inventory-2.svg) Components     | The help you're reading now      |
 | ![Blueprints](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/handyman.svg) Blueprints        |                                  |
 | ![Favorites](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/star.svg) Favorites              |                                  |
+| [Datasettings](dataset#datasettings)              |                                  |
 
 Two datasets can happily use the same name for different things. A `Wood` component in your Rust dataset and a
 `Wood` component in your Valheim dataset are separate records with separate costs, and neither one knows the
@@ -62,7 +63,8 @@ empty.
 ![Dataset](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/menu-book.svg) **Dataset** → ![Copy](https://raw.githubusercontent.com/NMitchell24/CraftingCalculator/main/docs/help/assets/content-copy.svg) **Copy dataset**
 
 Builds a new dataset that starts out as a copy of the one you're in. Every category, every
-component, every blueprint, and every favorite, all of it copied across.
+component, every blueprint, and every favorite, all of it copied across. Its
+[Datasettings](dataset#datasettings) come along too.
 
 This is what you want when the second dataset is *mostly* the same as the first. Say you've spent a week
 building out `Rust - Vanilla`, and then you join a modded server that has custom Crafting Recipes. 
