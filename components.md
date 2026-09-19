@@ -37,7 +37,8 @@ You have options here, and none of them are wrong:
   of a slog is this project", and Profit tells you whether the payoff is worth the grind.
 - **Zero.** If you only want the raw materials, leave every cost at 0 and simply ignore the money lines.
 
-> **Note:** Don't see this field? **Use Costs** is off for this dataset. See [Use Costs](dataset#use-costs).
+> **Note:** Don't see this field? **Calculate Costs** is off for this dataset.
+> See [Calculate Costs](dataset#calculate-costs).
 
 ### Production time per item
 
